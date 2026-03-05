@@ -1,0 +1,344 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1A803942-2E9B-4159-A4A1-EF639D6C1273}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Lakeside_Estate</RootNamespace>
+    <AssemblyName>Lakeside_Estate</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>logo.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AxShockwaveFlashObjects, Version=1.0.0.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="System">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Entity.Design" />
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddCust.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddCust.Designer.cs">
+      <DependentUpon>AddCust.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BookingList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BookingList.Designer.cs">
+      <DependentUpon>BookingList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CRPayment.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CRPayment.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CRPods.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CRPods.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CRPodTest.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CRPodTest.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="dsPayRpt.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsPayRpt.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsPodRpt.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsPodRpt.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsPodRpt2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsPodRpt2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Global.cs" />
+    <Compile Include="CustMaintenance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustMaintenance.Designer.cs">
+      <DependentUpon>CustMaintenance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Paylist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Paylist.Designer.cs">
+      <DependentUpon>Paylist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment.Designer.cs">
+      <DependentUpon>Payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PayUserControlCR.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PayUserControlCR.Designer.cs">
+      <DependentUpon>PayUserControlCR.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PodBooking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PodBooking.Designer.cs">
+      <DependentUpon>PodBooking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PodUserControlCR.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PodUserControlCR.Designer.cs">
+      <DependentUpon>PodUserControlCR.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PodMaintenance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PodMaintenance.Designer.cs">
+      <DependentUpon>PodMaintenance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForm.Designer.cs">
+      <DependentUpon>ReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StaffMaintenance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StaffMaintenance.Designer.cs">
+      <DependentUpon>StaffMaintenance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateCust.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateCust.Designer.cs">
+      <DependentUpon>UpdateCust.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AddCust.resx">
+      <DependentUpon>AddCust.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BookingList.resx">
+      <DependentUpon>BookingList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRPayment.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CRPayment.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRPods.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CRPods.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRPodTest.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CRPodTest.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustMaintenance.resx">
+      <DependentUpon>CustMaintenance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Paylist.resx">
+      <DependentUpon>Paylist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment.resx">
+      <DependentUpon>Payment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PayUserControlCR.resx">
+      <DependentUpon>PayUserControlCR.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PodBooking.resx">
+      <DependentUpon>PodBooking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PodUserControlCR.resx">
+      <DependentUpon>PodUserControlCR.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="PodMaintenance.resx">
+      <DependentUpon>PodMaintenance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportForm.resx">
+      <DependentUpon>ReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StaffMaintenance.resx">
+      <DependentUpon>StaffMaintenance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateCust.resx">
+      <DependentUpon>UpdateCust.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="dsPayRpt.xsc">
+      <DependentUpon>dsPayRpt.xsd</DependentUpon>
+    </None>
+    <None Include="dsPayRpt.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsPayRpt.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="dsPayRpt.xss">
+      <DependentUpon>dsPayRpt.xsd</DependentUpon>
+    </None>
+    <None Include="dsPodRpt.xsc">
+      <DependentUpon>dsPodRpt.xsd</DependentUpon>
+    </None>
+    <None Include="dsPodRpt.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsPodRpt.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="dsPodRpt.xss">
+      <DependentUpon>dsPodRpt.xsd</DependentUpon>
+    </None>
+    <None Include="dsPodRpt2.xsc">
+      <DependentUpon>dsPodRpt2.xsd</DependentUpon>
+    </None>
+    <None Include="dsPodRpt2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsPodRpt2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="dsPodRpt2.xss">
+      <DependentUpon>dsPodRpt2.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shine.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Estate.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Estate_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <DependentUpon>Estate.mdf</DependentUpon>
+    </Content>
+    <Content Include="logo.ico" />
+    <None Include="Resources\question-mark.png" />
+    <None Include="Resources\reports 2.png" />
+    <None Include="Resources\staff main 2.png" />
+    <None Include="Resources\pay main 2.png" />
+    <None Include="Resources\book main 2.png" />
+    <None Include="Resources\pod main 2.png" />
+    <None Include="Resources\cus main 3.png" />
+    <None Include="Resources\reports.png" />
+    <None Include="Resources\staff maintenance.png" />
+    <None Include="Resources\cus maintenance 2.png" />
+    <None Include="Resources\payment maintenance.png" />
+    <None Include="Resources\pod maintenance.png" />
+    <None Include="Resources\resort.png" />
+    <None Include="Resources\customer maintenance.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

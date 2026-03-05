@@ -1,0 +1,275 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="sqlSelectCommand1.DesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlSelectCommand1.CommandDesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlSelectCommand1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+  <metadata name="sqlInsertCommand1.DesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlInsertCommand1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+  <metadata name="sqlInsertCommand1.CommandDesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlUpdateCommand1.DesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlUpdateCommand1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+  <metadata name="sqlUpdateCommand1.CommandDesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlDeleteCommand1.DesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlDeleteCommand1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+  <metadata name="sqlDeleteCommand1.CommandDesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlDataAdapter1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="sqlSelectCommand2.DesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlSelectCommand2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+  <metadata name="sqlSelectCommand2.CommandDesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlInsertCommand2.DesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlInsertCommand2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+  <metadata name="sqlInsertCommand2.CommandDesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlUpdateCommand2.DesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlUpdateCommand2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+  <metadata name="sqlUpdateCommand2.CommandDesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlDeleteCommand2.DesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlDeleteCommand2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>0, 0</value>
+  </metadata>
+  <metadata name="sqlDeleteCommand2.CommandDesignTimeVisible" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>False</value>
+  </metadata>
+  <metadata name="sqlDataAdapter2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>188, 17</value>
+  </metadata>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAEAIACoEAAAFgAAACgAAAAgAAAAQAAAAAEAIAAAAAAAABAAABMLAAATCwAAAAAAAAAA
+        AAD//vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f////b///71///+9f///vX///71///+
+        9f///vX//v30//799P///vX///71///+9f///vX//v30//799P////b//fzz//799P/+/PP//v30///+
+        9f///vT//v30///+9f///vT//v30///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71////+P////v////7////+P///vj//v74//7+9f////v//fz2//378v////z//v74////
+        /f////r//v72///++P///vj///72////+v////z////6////9////vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX/9/Xq/+3p3P/t6dv/+ffs/+jj1P+2qI3/1c+7/7uwlv/Kv6j/2dPB/6+g
+        gv/IvaX/1Mu3/8zCqv/Hvqb/wrii/9jRv/////b/8O3f/+3p2v/x7eD/+vjt////9v///vX///71///+
+        9f///vX///71///+9f///vX///70////+f/t6t7/0sq1/9LKtf/n4tH/493O/7Oihf/Lw63/u7CX/8a6
+        o//p5dr/wbWd/9jPvP+olXb/vrGY/8O3nf+2qpH/4dzP//n37v/d1sL/yb+m/9nSvv/08ej////5///9
+        9P///vX///71///+9f///vX///71///+9f////b/+fft/+7q3f/x7eL/+Pbu//39+f/49u//7Onb//Ty
+        6P/6+fL/7end/+jk1f/49/D////4//389f/r59v/+Pbr//Xz6f/z8eX/7urc//Xy6f//////+fjx/+3p
+        2//8+vH////2///+9f///vX///71///+9f///vX//fzz///////Z0sD/h3BI/7Okh/+1p4v/0Mey/62e
+        f//BtZz/taaI/7Olif+6rZT/l4Rf/93Xxv////3//f31/8C1nv+yo4b/vrKX/7eqjv+ciWX/p5Z3/+Pd
+        zP/EuKH/loFg//n37f////j//v30///+9f///vX///71///+9f/+/fP//////9vTw/+nl33///////j2
+        7f+NeVH/mIVi//b07P+Daj7/saKF//Pw6v+OeVP/9/Xt////+f/7+fD/p5h4/8W6o//Aspn/uKmP/76w
+        mP/Ty77/sqSJ/8q+qf+gj2////////798////vX///71///+9f///vX///71//388///////0ci0/5eD
+        Yf///////////7mulv/Ryrn/8O3i/7Woi//DuJ//x72m/5yJZv/j3s////////Px5f+ZiGX/6ufc/8K2
+        nv++s5r/nIpp/6iaff/18+r/yb+r/5yLa//5+O/////4//799P///vX///71///+9f///vX//v30////
+        +f/o4c7/2s+2//335v/79eP//Pjo//z45v/68+H//Pfm//v25//079//9fLm//n37v/+/PP//fzz//n2
+        7P/48uL/+PLi//r04//27tv/+vXl//766v/79OH/9/De//z46////vX///71///+9f///vX///71///+
+        9f///vX///71/8/Frv+5qYr/qpRt/6iRaf+mjmP/qJBl/6mRaP+pkmn/t6OA/9rPuP/48+j/9/Ln//fy
+        6P/x7OD/zL+l/7+sjP+5pYL/qJBo/6iRZ/+mj2X/pI1j/6eQaP+qlG7/zcOq////+P///vT///71///+
+        9f///vX///71//798/////z/2tPB/3tkPP92XTT/bFEk/3FWKv9zWSz/gWtC/5qFYf/NvZ7/2s62/+nj
+        1f/r5+D/7erk/+bf0f/NwKP/xrSQ/8u7m/+woof/jXtZ/25VKv9wVyz/clgt/39oP//d18X////8//79
+        8////vX///71///+9f///vX//v30////9//4+O7/jHhR/1s7CP+CakP/dVkt/4RsQv+djm7/gmtB/21Q
+        Hv97YTX/cFUo/6KRcv/n49r/08u6/7epj/+ciWf/blEg/3NXKv+LdlH/gm1G/2tQI/9nSxz/kn5Z//n4
+        7/////f//v30///+9f///vX///71///+9f///vX//v30/////P+omXf/a04e/4x2Tv99Yzb/ppV3/4lz
+        Tf9oTBv/pJFu/+zp4f/u7Of/+vn2/////////v/////+//z78/+8r5L/Z0gY/2BAEP9gQQ//hW1F/2dJ
+        Gf+un4H////+//798////vX///71///+9f///vX///71///+9f/+/PP//////76ymP+Caj//rp5+/35k
+        Nv/DtJH/p49j/9jJpv/w5cn/9evX//7+/P////////////v69v/r38T/6dq5//Tpy//Uw5//oYph/3th
+        M/+zpYn/gGc6/8a6of///////vzz///+9f///vX///71///+9f///vX///71//788///////2NG+/4x3
+        Tv/Nw63/sKGE/7yme//p17H/5tOt/+PQqv/j0Kv/5te5//Do2P/x6Nj/5ta2/+POpv/k0Kn/3suj/+zc
+        tv++qID/rp+B/8vCq/+Pd0//4dvJ/////v/+/fP///71///+9f///vX///71///+9f///vX//v30////
+        /P/o5NT/qJh2//z78f/49+//qZVv/9W9jP/bxZf/2MKT/9rDlv/YwZT/2L+P/9e+jv/ZwZH/2cOV/9bB
+        k//bxpr/zreG/6aUcv/6+fL/+ffs/6aVc//u693////6//799P///vX///71///+9f///vb///71///+
+        9f///vX///71//389P/18un///72///////g283/m39K/9S6g//Uvo3/zreG/8+3hv/RuIb/0biH/8+3
+        hv/Otob/1b2N/9C4gv+YgE3/49/U/////v///vb/9fPp//799f///vX///71///+9f///vX///71///+
+        9v///vX///71///+9f///vX///71//7+9////vT//fzy///////Xz7//m4BP/7iaXv/Lr3f/zbJ+/8yy
+        f//Ns3//zbN+/8uveP+2mF7/mIBP/9nUxf///////fzy///+9P///vf///71///+9f///vX///71///+
+        9f///vX///72///+9f///vX///71///+9f///vX///30///+9f///vX//fzy///////p5dr/qJRt/5t+
+        Rf+jhEX/qYlJ/6mISf+igkX/mXtG/6iVcP/q593///////388v///vX///71///99P///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX//vzy//7+
+        +v//////6+jb/8zBqv+9rpD/va+S/8vBq//q59v///////7++v/+/PL///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX//v3z//788v////z/////////////////////////+//+/PL//v30///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71//799P/9/PL//fvy//378v/9/PL//v30///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9v///vX///71///+9f///vX///71///+9f///vX///71///+9f///vX///71///+
+        9f///vX///71///+9f///vX/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+</value>
+  </data>
+</root>
